@@ -33,7 +33,7 @@ def build_welcome_card() -> dict:
             "header": {
                 "title": {
                     "tag": "plain_text",
-                    "content": "🎉 欢迎来到开源 AI 社区 · 开源项目与资源入口",
+                    "content": "🎉 欢迎来到开源 AI 社区 · 开源手册与项目入口",
                 },
                 "template": "blue",
             },
@@ -42,18 +42,19 @@ def build_welcome_card() -> dict:
                     "tag": "markdown",
                     "content": (
                         "欢迎各位同频的伙伴！不管你目前技术水平高低，这里都坚持 **不卖课、不商业化、纯开源平等交流**。\n\n"
-                        "⭐ **所有免费开源工具包、更新日志以及 Skills 源码都会在我的 GitHub 持续发布**，社区手册和整理好的资源也会同步更新在下方链接里。希望大家多多支持我把开源社区一直做下去，欢迎去 **GitHub 搜索 `0xTaoZ`** 点个 **Follow 和 Star**！"
+                        "⭐ **所有免费开源手册、工具包、更新日志、Skills 源码以及每日从 X 与海外社区抓取的最新 AI 速报，都会持续开源发布在我的 GitHub 仓库**（每日最新新闻也会同步推送到本飞书群，方便大家第一时间看）。\n"
+                        "希望大家多多支持我把开源社区一直做下去，欢迎去 **GitHub 搜索 `0xTaoZ`** 点个 **Follow 和 Star**！"
                     ),
                 },
                 {"tag": "hr"},
                 {
                     "tag": "markdown",
                     "content": (
-                        "**🚀 重点开源项目（全部免费开源）**\n"
+                        "**🚀 开源手册 & 重点开源三件套（全部免费开源，直接可访问）**\n"
+                        "• **📚 Open AI Playbook（开源实战手册）**：零基础大白话入门（Agent/Harness/MCP/Skills）、6 套办公与 PPT 模板、Vibe Coding 指南、精选 Skills 宝库与每日海外 X 速报\n"
                         "• **🧩 OneBrain Rooms**：本地多 Agent 群聊工作台（复用本地已有订阅，一家限额自动换家接着干）\n"
                         "• **🧠 brain-recall**：跨会话共享记忆框架（双层 Raw-RAG，长对话实测省约 80.9% Token）\n"
-                        "• **🛡️ dsh-aegis（DSH 破甲专项优化）**：专门针对 **学生党** 与 **红队 / 安全研究** 深度优化的零依赖开源工具，直达 Skill 层扫描、检测与破甲加固处理\n"
-                        "• **📚 社区开源知识库**：零基础大模型选型、PPT 实战模板、AI 编程工具对比、精选开源 Skills 清单与每日海外速报"
+                        "• **🛡️ dsh-aegis（DSH 破甲专项优化）**：专门针对 **学生党** 与 **红队 / 安全研究** 深度优化的零依赖开源工具，直达 Skill 层扫描、检测与破甲加固处理"
                     ),
                 },
                 {
@@ -63,10 +64,19 @@ def build_welcome_card() -> dict:
                             "tag": "button",
                             "text": {
                                 "tag": "plain_text",
-                                "content": "⭐ GitHub 点 Follow/Star (0xTaoZ)",
+                                "content": "⭐ 关注群主 GitHub (0xTaoZ)",
                             },
                             "type": "primary",
                             "url": GITHUB_PROFILE_URL,
+                        },
+                        {
+                            "tag": "button",
+                            "text": {
+                                "tag": "plain_text",
+                                "content": "📚 开源 AI 实战手册 & 每日速报",
+                            },
+                            "type": "default",
+                            "url": PLAYBOOK_GITHUB_URL,
                         },
                         {
                             "tag": "button",
@@ -94,15 +104,6 @@ def build_welcome_card() -> dict:
                             },
                             "type": "default",
                             "url": RECALL_URL,
-                        },
-                        {
-                            "tag": "button",
-                            "text": {
-                                "tag": "plain_text",
-                                "content": "📚 开源 AI 实战手册（知识库）",
-                            },
-                            "type": "default",
-                            "url": WIKI_URL,
                         },
                     ],
                 },
