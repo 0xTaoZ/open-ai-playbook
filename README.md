@@ -73,13 +73,21 @@ flowchart LR
 
 ---
 
-## 🚀 配套开源项目（全部免费开源，直接可用）
+## 🚀 配套开源三件套（全部免费开源，直接可用）
 
-| 项目 | 一句话核心能力 | 适用场景 | 仓库 |
-| --- | --- | --- | --- |
-| **OneBrain Rooms** | 本地多 Agent 群聊工作台（macOS），复用本地已有订阅、不碰 API Key，一家限额自动换家接着干 | Claude Code / Codex / Gemini / DeepSeek 协同开发 | [0xTaoZ/onebrain-rooms](https://github.com/0xTaoZ/onebrain-rooms) |
-| **brain-recall** | 双层 Raw-RAG 跨会话共享记忆框架，毫秒级召回历史决策，100 轮长对话实测省约 **80.9% Token** | 解决 AI 换窗口失忆、大幅降低上下文 Token 消耗 | [0xTaoZ/brain-recall](https://github.com/0xTaoZ/brain-recall) |
-| **dsh-aegis** | 零依赖 DSH 破甲与 Skill 层扫描加固工具，面向 **学生党** 与 **红队 / 安全研究** 深度优化 | DeepSeek / DSH 学习实验、CTF 与授权安全演练 | [0xTaoZ/dsh-aegis](https://github.com/0xTaoZ/dsh-aegis) |
+学完教程想立刻用上实战工具？下面 3 个核心开源项目全部代码公开、零商业套路，欢迎按需自取，觉得顺手记得点个 **Star** 支持持续维护：
+
+### 1. 🧩 [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) — 本地多 Agent 群聊工作台（macOS）
+- **解决痛点**：开一堆终端来回复制粘贴、写到一半某家 AI 撞限额卡死。
+- **核心亮点**：直接复用你本机已有的 Claude Code / Codex / Gemini CLI / DeepSeek 订阅（**不碰 API Key**），拉进同一个群里 `@` 谁谁干活，一家额度用完**自动换家无缝接力**，支持一键下载 DMG 开箱即用。
+
+### 2. 🧠 [brain-recall](https://github.com/0xTaoZ/brain-recall) — 跨会话共享记忆与省 Token 引擎
+- **解决痛点**：换个窗口/换个工具 AI 就彻底失忆，长对话 Token 像流水一样烧。
+- **核心亮点**：本地优先的 **Raw-RAG 双层记忆框架**（CLI + MCP Server，零额外 LLM 调用费），入库自动脱敏防密钥泄露，`<1 ms` 召回历史工作记录，**100 轮长对话实测省约 80.9% Token**，兼容 Claude Code / Codex / Gemini CLI / Cursor / OpenCode。
+
+### 3. 🛡️ [dsh-aegis](https://github.com/0xTaoZ/dsh-aegis) — 学生党 & 红队向 DSH 破甲与 Skill 层加固工具
+- **解决痛点**：常规补丁只停留在 `node_modules` 宿主层，拦不住 Skill 层里几十行死板约束导致的误杀拒答。
+- **核心亮点**：专门面向 **学生党** 与 **红队 / 安全研究（学习实验、CTF、授权演练）** 深度优化，直达 Skill 层执行 **Scan → Detect → Seal**，**零外部依赖**，源码完全透明可审计。
 
 ---
 

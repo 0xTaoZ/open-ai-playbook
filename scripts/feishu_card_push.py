@@ -121,6 +121,10 @@ def build_welcome_card() -> dict:
     }
 
 
+PLAYBOOK_GITHUB_URL = "https://github.com/0xTaoZ/open-ai-playbook"
+DAILY_GITHUB_URL = "https://github.com/0xTaoZ/open-ai-playbook/blob/main/04-%E6%AF%8F%E6%97%A5%E6%B5%B7%E5%A4%96%E5%BC%80%E6%BA%90%E9%80%9F%E6%8A%A5/README.md"
+
+
 def build_digest_card(title: str, md_body: str) -> dict:
     return {
         "msg_type": "interactive",
@@ -140,11 +144,20 @@ def build_digest_card(title: str, md_body: str) -> dict:
                             "tag": "button",
                             "text": {
                                 "tag": "plain_text",
-                                "content": "📚 查看完整开源手册 & Skills 库",
+                                "content": "⭐ 去 GitHub 看全文 & 点 Star",
                             },
                             "type": "primary",
-                            "url": WIKI_URL,
-                        }
+                            "url": DAILY_GITHUB_URL,
+                        },
+                        {
+                            "tag": "button",
+                            "text": {
+                                "tag": "plain_text",
+                                "content": "📚 开源 AI 实战手册总目录",
+                            },
+                            "type": "default",
+                            "url": PLAYBOOK_GITHUB_URL,
+                        },
                     ],
                 },
             ],
