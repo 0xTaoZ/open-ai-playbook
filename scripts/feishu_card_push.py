@@ -33,7 +33,7 @@ def build_welcome_card() -> dict:
             "header": {
                 "title": {
                     "tag": "plain_text",
-                    "content": "🎉 欢迎来到开源 AI 社区 · 开源手册与项目入口",
+                    "content": "🎁 终于把咱们这个开源 AI 社区开起来了！",
                 },
                 "template": "blue",
             },
@@ -41,17 +41,19 @@ def build_welcome_card() -> dict:
                 {
                     "tag": "markdown",
                     "content": (
-                        "欢迎各位同频的伙伴！不管你目前技术水平高低，这里都坚持 **不卖课、不商业化、纯开源平等交流**。\n\n"
-                        "⭐ **所有免费开源手册、工具包、更新日志、Skills 源码以及每日从 X 与海外社区抓取的最新 AI 速报，都会持续开源发布在我的 GitHub 仓库**（每日最新新闻也会同步推送到本飞书群，方便大家第一时间看）。\n"
-                        "希望大家多多支持我把开源社区一直做下去，欢迎去 **GitHub 搜索 `0xTaoZ`** 点个 **Follow 和 Star**！"
+                        "欢迎大家来到这里，**终于把咱们这个社区开起来了！**\n"
+                        "这里坚持 **不卖课、不商业化、纯开源平等交流**，不管你是零基础还是资深开发者都非常欢迎。\n\n"
+                        "🎁 **给大家准备了一份见面礼**：我专门为群里的朋友开源了一套免费学习项目 **`Open AI Playbook`**（从零基础搞懂 Agent / Harness、办公做 PPT 模板，到 Vibe Coding、Skills / MCP 实战全都有），也把我平时自用的三个免费开源工具一起放出来了。\n\n"
+                        "📰 **每天同步最新一手 AI 动态**：以后我的 Agent 每天都会从 **X** 和海外最新平台抓取 **最近 48 小时内** 真正有用的新模型、Agent 工作流和硬核开源项目，翻译整理后发到 GitHub，同时也会同步推送到咱们这个飞书群里。\n\n"
+                        "⭐ **真的希望大家能够支持一下我把开源社区一直跑下去**：方便的话可以去 **GitHub 上关注一下我的账号 `0xTaoZ`**，顺手给项目点个 **Star**，后续所有新工具、新 Skills 和更新日志都会第一时间发在上面！"
                     ),
                 },
                 {"tag": "hr"},
                 {
                     "tag": "markdown",
                     "content": (
-                        "**🚀 开源手册 & 重点开源三件套（全部免费开源，直接可访问）**\n"
-                        "• **📚 Open AI Playbook（开源实战手册）**：零基础大白话入门（Agent/Harness/MCP/Skills）、6 套办公与 PPT 模板、Vibe Coding 指南、精选 Skills 宝库与每日海外 X 速报\n"
+                        "**🚀 见面礼 & 开源三件套（全部免费开源）**\n"
+                        "• **📚 Open AI Playbook**：专门为群友开源的零基础到进阶实战手册 + 每日 X 最新 AI 速报\n"
                         "• **🧩 OneBrain Rooms**：本地多 Agent 群聊工作台（复用本地已有订阅，一家限额自动换家接着干）\n"
                         "• **🧠 brain-recall**：跨会话共享记忆框架（双层 Raw-RAG，长对话实测省约 80.9% Token）\n"
                         "• **🛡️ dsh-aegis（DSH 破甲专项优化）**：专门针对 **学生党** 与 **红队 / 安全研究** 深度优化的零依赖开源工具，直达 Skill 层扫描、检测与破甲加固处理"
@@ -73,7 +75,7 @@ def build_welcome_card() -> dict:
                             "tag": "button",
                             "text": {
                                 "tag": "plain_text",
-                                "content": "📚 开源 AI 实战手册 & 每日速报",
+                                "content": "🎁 领见面礼：开源 AI 手册 & 速报",
                             },
                             "type": "default",
                             "url": PLAYBOOK_GITHUB_URL,
