@@ -5,6 +5,47 @@
 
 ---
 
+## 2026-12-24 · 今日精选（Claude Code 创始人亲授新用法、Unit 42 重磅报告与 12 个开源平替 · 6 条）
+
+### 一、⚡ Claude Code 创始人亲授 + 实用自查
+
+#### 1. Claude Code 创始人 Boris Cherny 亲自更新：“2026 年底，我自己现在是怎么用 Claude Code 的”（12-23 晚）
+- **发生了什么**：Claude Code 创始人 `@bcherny` 发长文更新自己的日常实战用法——随着过去一年模型能力和 Claude Code 新特性大幅进化，他现在的用法已经和一年前完全不同，想把 Claude Code 用出上限的同学强烈建议直接看创始人原贴。
+- **X 官方原推**：[x.com/bcherny/status/2135821781680509089](https://x.com/bcherny/status/2135821781680509089)
+
+#### 2. 补充 `skills.sh` 投毒事件 1 分钟终端自查法（12-24 今日）
+- **发生了什么**：针对前两天曝光的 `skills.sh` 近万个假技能投毒，海外开发者整理了最快的 1 分钟排查命令：终端直接运行 `npx skills list` 和 `npx skills ls -g`，核对有没有不认识的 `surge.sh` 或刚注册的 `-kit` 仓库来源；以后装任何第三方 Skill 前务必做到**三查：查作者、查账号注册时间、查 `SKILL.md` 有没有夹带自动执行脚本**。
+- **X 原推直达**：[x.com/i/status/2136060057380917271](https://x.com/i/status/2136060057380917271)
+
+---
+
+### 二、🛡️ 网络安全、红队攻防与假期实战项目
+
+#### 3. Palo Alto Unit 42 重磅遥测：公网 AI 自动化攻击框架（AOF）暴增 113%，正在取代 Cobalt Strike（12-24 今日）
+- **发生了什么**：Palo Alto Networks 旗下 Unit 42 威胁情报团队公布最新全球扫描数据：10 月到 12 月，公网可探测的 AI 攻击框架日均活跃实例从约 4,000 飙升至 **8,300（+113%）**，目前已追踪到 38 个独立平台，前三名为 **ARTEX、CyberStrikeAI、PentAGI**。
+- **行业拐点**：报告明确指出，AI 自主攻击平台正在快速取代传统的 Cobalt Strike 和 Sliver，且把“初始突破 → 内网横向”压短到传统 SOC 告警还没人工分诊完就已经结束。防守方必须转向行为节奏检测、高危补丁极速响应与强身份隔离。
+- **X 原推直达**：[x.com/i/status/2136170085844652482](https://x.com/i/status/2136170085844652482)
+
+#### 4. 8 个真正值得收藏的开源 AI 安全 / 红队 GitHub 仓库（12-23 晚 · 864 赞 · 4.3 万浏览）
+- **发生了什么**：安全研究者筛完市面上所有 AI 安全仓库后，挑出 8 个高星真硬货（仅限本地靶场与合法授权测试）：
+  - `Anthropic Cybersecurity Skills`（38.1K ★）、`promptfoo`（28.8K ★，测 Prompt/Agent/RAG 安全）、`PentestGPT`（17.1K ★）、`Claude-Red`（13.3K ★）、`garak`（12.8K ★，模型漏洞扫描）、`AI-Infra-Guard`（8.0K ★，专查 Agent / Skills / MCP 安全）、`T3MP3ST`（7.5K ★）和 `pentest-ai-agents`（50 个 Claude Code 渗透子 Agent）。
+- **X 原推直达**：[x.com/i/status/2135885212940693967](https://x.com/i/status/2135885212940693967)
+
+#### 5. 圣诞/元旦假期就能做完并写进简历的 6 个硬核网络安全实战项目（12-23 · 66 赞）
+- **发生了什么**：别再刷 10 小时的视频合集了！安全顾问整理了 6 个面试官真正买账的假期实战小项目：AD 域控本地攻防靶场、Wazuh 迷你 SOC、OWASP Juice Shop 漏洞复现并写修复代码、Wireshark PCAP 溯源，以及 **Ollama + 本地 MCP 提示词注入与防泄密实验室**——挑 1 个做完把复盘推到 GitHub，直接领先 95% 只攒结课证书的人。
+- **X 原推直达**：[x.com/i/status/2135791042872086949](https://x.com/i/status/2135791042872086949)
+
+---
+
+### 三、🚀 开源平替终极清单
+
+#### 6. 12 个热门付费 AI 产品的免费开源平替清单（2026 年末更新版）（12-23/24）
+- **发生了什么**：几乎每一个热门商业 AI 软件现在都有了高星开源平替，全都能自己本地跑：
+  - `Claude Code → OpenCode (235.5K ★)`｜`ChatGPT → Open WebUI (161.8K ★)`｜`Claude Design → OpenDesign (113.2K ★)`｜`CapCut → OpenCut (100.9K ★)`｜`Devin → OpenHands (96.2K ★)`｜`ElevenLabs → Voicebox (63.5K ★)`｜`NotebookLM → Open Notebook (43.1K ★)`｜`Granola → Meetily (33.6K ★)`｜`Wispr Flow → OpenWhispr (14K ★)`。
+- **X 原推直达**：[12 个完整开源平替清单](https://x.com/eli__berman/status/2135720233524670958)
+
+---
+
 ## 2026-12-23 · 今日精选（Anthropic 免费安全扫描器、斯坦福 ARTEMIS、AWS 开源工作流与 9.9 分高危预警 · 6 条）
 
 ### 一、🛡️ 网络安全、开源红蓝对抗与 9.9 分预警
