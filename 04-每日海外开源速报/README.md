@@ -5,6 +5,49 @@
 
 ---
 
+## 2027-01-02 · 今日精选（2027 全网大模型最新价格表、22 大 AI 渗透框架检测规则与 Skill 去重实测 · 6 条）
+
+### 一、💵 2027 开年模型价格与选型参考
+
+#### 1. 2027 年 1 月全网 24 款主流大模型官方 API 输出价格全表（01-01 · 252 赞 · 11 万浏览）
+- **发生了什么**：数据博主 `@stats_feed` 汇总了 2027 年 1 月 1 日最新官方标准 API 输出价格（每百万 Output Token），方便大家做多模型路由与账单规划：
+  - **顶级旗舰档**：`GPT-6.3 Astra` / `Claude Fable 5.2` **\$40**｜`Claude Opus 5.6` / `Gemini Carbon` / `Meta Muse Wonder` **\$20**｜`Gemini Neon` **\$15**；
+  - **主力性价比档**：`GPT-6.2 Sol` / `Claude Sonnet 5.6` / `Kimi K3.1 Pro` **\$10**｜`Gemini Helium/Hydrogen` **\$7.50**｜`Grok 5` **\$6**（Beta 期 **\$3**）；
+  - **高性价比 & 开源/国产档**：`Qwen4-Max` **\$4.50**｜`GLM-5.4` **\$4.40**｜`DeepSeek V4 Pro` **\$3.96**（闲时半价）｜`MiniMax M4` **\$3.10**｜`DeepSeek V4.1 Flash` / `Kimi K3.2 Flash` **\$1.20**｜`GPT-6 Luna` / `Claude Haiku 5.5` **\$0.50**。
+- **X 原推直达**：[x.com/i/status/2139102394038288805](https://x.com/i/status/2139102394038288805)
+
+---
+
+### 二、🛡️ 网络安全、蓝队规则库与 2027 渗透趋势
+
+#### 2. 免费开源蓝队检测库发布：覆盖 22 个开源 AI 渗透框架的 174 条 IOC + 37 条 Sigma + 68 条 YARA 规则（01-02 今日）
+- **发生了什么**：Procyon Security Consulting 通过静态审计 22 个主流开源 AI 渗透框架源码，在 GitHub 公开了 **`RedTeamRaccoon/ai-pentest-framework-indicators`**（TLP:CLEAR），包含 174 条指标、37 条 Sigma 规则和 68 条 YARA 规则。
+- **落地提醒**：先在 SIEM 里跑几天只告警模式，并把自家授权红队流量加白，再开自动拦截。
+- **X 原推直达**：[x.com/i/status/2139306457505882256](https://x.com/i/status/2139306457505882256)
+
+#### 3. The Hacker News 2027 深度：为什么“能证明可利用”远比“扫出多少个洞”值钱（01-02 今日 · 74 赞 · 2.1 万浏览）
+- **发生了什么**：Verizon 2026 报告显示，去年进入 CISA 已知被利用（KEV）清单的高危洞里**只有 26% 真正被修掉**。2027 年 AI 自主渗透的核心正在从“堆砌几百条理论扫描报告”转向**“给出可复现利用链的真洞证明（Proof of Exploit）”**。
+- **X 原推直达**：[x.com/i/status/2139209064588722485](https://x.com/i/status/2139209064588722485)
+
+---
+
+### 三、⚡ X 大佬 Agent 工程避坑与实战
+
+#### 4. 硬核实测：Codex & Claude Code 多目录 Skill 重复加载与省上下文避坑指南（01-01）
+- **发生了什么**：中文博主 `@WanTouAi` 实测 `codex-cli 0.179.0` 发现，如果在 `~/.agents/skills`、`~/.codex/skills` 和项目 `.agents/skills` 放了 3 份同名实体副本，Agent 启动时会重复加载 3 次白白吃上下文；**改成 1 份原件 + 2 条软链接（symlink）则自动去重只占 1 条**。
+- **实用技巧**：Codex 可在 `config.toml` 用 `[[skills.config]] enabled=false` 无损停用单条技能；Claude Code（v2.1.252+）则可用 `/skill-doctor` 一键查闲置技能、空格开关停用。
+- **X 原推直达**：[x.com/i/status/2138826681586733233](https://x.com/i/status/2138826681586733233)
+
+#### 5. Lauren Tan 9 步 AI 软件工厂实战：开源 60 个 Skills（`pstack`）+ 3 页核心决策文件（01-01）
+- **发生了什么**：拆解如何从“同时开 10 个混乱对话框当保姆”升级成“2 个经理 + 6 个专项 Bot”的自主团队。最值得抄的两招：一是直接装她开源的 60 个技能包 `pstack`；二是让 AI 访谈你写出三份一页纸规矩——**`design-principles`（取舍原则）、`project-goals`（目标指标）、`empirical-research`（验证方法）**，以后遇到分歧 Agent 自己查表推进，不用动不动停下来问你。
+- **X 原推直达**：[x.com/i/status/2139081100504744388](https://x.com/i/status/2139081100504744388)
+
+#### 6. RunLlama 实测 18 套方案解析 100 份复杂 PDF：最强单模型只拿 61 分，交叉核验不可少（01-01）
+- **发生了什么**：RunLlama 团队在 100 份高难度合成 PDF 上实测 18 套提取方案（要求每个字段完全准确），单方案最高仅 **61/100**（前三名为 `Claude Code Opus 5.5`、`Codex GPT-6 Astra` 和 `LlamaExtract Max`），三者互补上限才到 **84/100**。做财务/合同/医疗文档解析时，务必加代码校验或双模型交叉复核，别盲信单次输出。
+- **X 原推直达**：[x.com/i/status/2138944829057028240](https://x.com/i/status/2138944829057028240)
+
+---
+
 ## 2027-01-01 · 2027 元旦首期精选（Nuclei AI Agent 越界事故、Anthropic 隐私风波、Grok 5 与 Cursor 开源插件 · 6 条）
 
 ### 一、🚨🛡️ 网络安全、供应链事故与隐私警报
